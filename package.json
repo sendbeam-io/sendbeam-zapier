@@ -40,6 +40,6 @@
   "devDependencies": {
     "jest": "^30.5.1",
     "nock": "^14.0.17",
-    "zapier-platform-cli": "19.1.0"
+    "zapier-platform-cli": "19.4.0"
   }
 }
